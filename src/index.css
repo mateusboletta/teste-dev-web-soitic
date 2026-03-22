@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Isso remove qualquer interferência de cores padrão do navegador, feito para conseguir aplicar o efeito de troca de modo noturno ou claro */
+:root {
+  color-scheme: light dark;
+}
